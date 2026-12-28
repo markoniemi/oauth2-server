@@ -37,7 +37,7 @@ IntelliJ MCP tools are aware of the project structure, dependencies, and IDE sta
 ## Architecture Overview
 
 ### OAuth2 Authorization Server
-A Spring Boot 4.0.3 (Spring Security 7) OAuth2 Authorization Server with:
+A Spring Boot 4.1.4 (Spring Security 7) OAuth2 Authorization Server with:
 - **OAuth2 Authorization Code flow** with PKCE support
 - **OpenID Connect** discovery endpoint
 - **JWT token** generation

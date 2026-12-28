@@ -5,7 +5,7 @@ OAuth2TestContainers is a reusable library that allows you to spin up an OAuth2 
 ## Overview
 
 This library provides a TestContainers extension that:
-- Manages the lifecycle of an OAuth2 Authorization Server Docker container (Spring Boot 4.0.3, Spring Security 7.0)
+- Manages the lifecycle of an OAuth2 Authorization Server Docker container (Spring Boot 4.1.4, Spring Security 7.1)
 - Starts with the server's bundled defaults: a public PKCE client `frontend-client` and no users
 - Configures users and clients with a plain Spring Boot config file that overrides the defaults
 - Supports custom issuer URLs and context paths
@@ -307,5 +307,5 @@ class MyApplicationIT {
 
 | OAuth2 Server Version | Spring Boot | Spring Security | Status |
 |---|---|---|---|
-| 4.0.3+ | 4.0.3 | 7.0+ | Current |
+| 4.1.4+ | 4.1.4 | 7.1+ | Current |
 | 0.1-SNAPSHOT | 3.5.6 | 6.x | Deprecated |

@@ -72,7 +72,7 @@ Priorities: `high` | `medium` | `low`.
 
 ## Backlog
 
-### prepare for external use [draft, high]
+### prepare for external use [planning, high]
 
 Customers will use the server and `OAuth2Container` in their integration tests. Do this before `generic auth`.
 
@@ -90,7 +90,7 @@ file: [generic-auth.md](generic-auth.md)
 - could they use spring-boot auth server without oauth2-server?
 - is there a competing github repo that i and my customers could use?
 
-### fix TechSpec errors [draft, medium]
+### fix TechSpec errors [planned, medium]
 
 `docs/TechSpec.md` says things the server does not do. Check each against the code and correct it:
 
@@ -99,6 +99,7 @@ file: [generic-auth.md](generic-auth.md)
 - CORS follows the clients' redirect URIs: it is a separate setting, `app.cors.allowed-origins`
 - `withRequireProofKey(true)` and the `Client` constructor: neither is in the library
 
-### update Spring Boot [draft, medium]
+### update Spring Boot [in_progress, medium]
+file: [update-spring-boot.md](update-spring-boot.md)
 
 The project is on Spring Boot 4.0.3 and dynamic-form is on 4.1.2. Take at least the latest 4.0 patch; the plan should say whether to move to a newer minor version instead. Run all tests here and dynamic-form's backend tests, and update the version numbers in the docs.

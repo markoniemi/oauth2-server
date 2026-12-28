@@ -13,7 +13,7 @@ description: Use when working on the auth-server module of oauth2-server — Spr
 
 ## Technology Stack
 
-- Spring Boot 4.0.3, Spring Security 7 (authorization server built in), Java 21
+- Spring Boot 4.1.4, Spring Security 7 (authorization server built in), Java 21
 - `spring-boot-starter-security-oauth2-authorization-server`, Actuator
 - Lombok, Apache Commons Collections 4
 - Tests: JUnit 5, Spring Boot Test, HtmlUnit

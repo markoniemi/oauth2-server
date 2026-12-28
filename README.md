@@ -1,6 +1,6 @@
 # OAuth2 Authorization Server
 
-A Spring Boot 4.0.3 OAuth2 Authorization Server with integrated TestContainers support for testing downstream applications.
+A Spring Boot 4.1.4 OAuth2 Authorization Server with integrated TestContainers support for testing downstream applications.
 
 ## Quick Start
 
@@ -108,7 +108,7 @@ mvn -pl auth-server-testcontainers verify -Dit.test=ContainerIT
 
 ## Technologies
 
-- Spring Boot 4.0.3
+- Spring Boot 4.1.4
 - Spring Security OAuth2 Authorization Server
 - Spring Web
 - Jackson (with YAML support)

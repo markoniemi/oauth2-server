@@ -6,9 +6,9 @@ OAuth2 Authorization Server providing OpenID Connect (OIDC) discovery, JWT token
 
 ## Key Technologies
 
-- **Spring Boot**: 4.0.3
-- **Spring Security**: 7.0
-- **Spring Authorization Server**: Integrated with Spring Security 7.0
+- **Spring Boot**: 4.1.4
+- **Spring Security**: 7.1
+- **Spring Authorization Server**: Integrated with Spring Security 7.1
 - **Java**: 21
 - **JWT**: RS256 (RSA key pair auto-generated at startup)
 
