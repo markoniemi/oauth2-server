@@ -99,7 +99,7 @@ file: [generic-auth.md](generic-auth.md)
 - CORS follows the clients' redirect URIs: it is a separate setting, `app.cors.allowed-origins`
 - `withRequireProofKey(true)` and the `Client` constructor: neither is in the library
 
-### update Spring Boot [in_progress, medium]
+### update Spring Boot [in_review, medium]
 file: [update-spring-boot.md](update-spring-boot.md)
 
 The project is on Spring Boot 4.0.3 and dynamic-form is on 4.1.2. Take at least the latest 4.0 patch; the plan should say whether to move to a newer minor version instead. Run all tests here and dynamic-form's backend tests, and update the version numbers in the docs.
